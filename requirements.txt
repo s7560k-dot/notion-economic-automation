@@ -1,0 +1,7 @@
+# 노션 경제 지표 자동화 시스템 의존성
+# 설치 명령: pip install -r requirements.txt
+
+python-dotenv>=1.0.0   # .env 파일에서 환경 변수 로드
+yfinance>=0.2.40       # 시장 데이터 수집 (금리, 환율, 원자재 등)
+google-genai>=1.0.0     # Google Gemini 최신 SDK
+requests>=2.31.0       # 노션 REST API HTTP 호출
